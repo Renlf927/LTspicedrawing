@@ -1,0 +1,7 @@
+{
+  "ltspiceExe": "D:\\Apps\\LTspice\\LTspice.exe",
+  "workspaceDir": "D:\\LTSpicefile",
+  "safeCopy": true,
+  "defaultOutputDir": "D:\\LTSpicefile\\runs",
+  "preferredCircuitFormat": "asc"
+}

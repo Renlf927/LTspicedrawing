@@ -1,0 +1,7 @@
+interface:
+  display_name: "LTspice Lab Assistant"
+  short_description: "Build LTspice lab circuits from PPTs"
+  default_prompt: "Use $ltspice-lab-assistant to create an LTspice-ready circuit from my analog electronics lab material."
+
+policy:
+  allow_implicit_invocation: true

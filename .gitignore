@@ -1,0 +1,22 @@
+# LTspice simulation outputs
+*.log
+*.raw
+*.op.raw
+*.net
+*.plt
+*.fft
+*.fail
+
+# Runner output folders
+runs/
+.workbench/
+CodexWorkbench/
+
+# Local-only overrides
+ltspice-workflow.local.json
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
