@@ -54,6 +54,10 @@ flow, top supply rail, bottom ground rail, DC supply at the far right, a single
 ground symbol pulled down below the bottom rail, visible feedback branches, and
 spacious labels that do not overlap wires or devices.
 
+Keep generated folders lean. For schematic-only requests, create the `.asc`
+only; skip helper netlists, notes, and measurement-plan files unless the user
+asks for them.
+
 ## File Placement
 
 Do not place generated experiment files in a user's existing LTspice top-level

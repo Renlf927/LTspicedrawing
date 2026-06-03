@@ -5,9 +5,10 @@ analog electronics lab work.
 
 The project has two jobs:
 
-- Run `.asc` and `.cir` files in LTspice batch mode.
-- Give Codex a repeatable workflow for turning lab PPTs into LTspice-ready
-  circuits, measurement directives, and validation notes.
+- Give Codex a repeatable workflow for turning lab PPTs, screenshots, and
+  circuit descriptions into clean LTspice `.asc` schematics.
+- Optionally run `.asc` and `.cir` files in LTspice batch mode when simulation
+  or validation is requested.
 
 ## Requirements
 
@@ -76,10 +77,10 @@ automatically. Then you can ask:
 Use the uploaded analog electronics lab PPT to create an LTspice circuit named Lab6_CE_Amp.
 ```
 
-Codex should create an experiment folder in the configured workspace, generate
-an `.asc` schematic by default, add simulation directives and reasonable
-`.meas` directives, and optionally run this project's LTspice runner to check
-logs for errors.
+Codex should create an experiment folder in the configured workspace and
+generate a clean `.asc` schematic by default. It should add simulation
+directives, `.meas` directives, netlists, or notes only when the user asks for
+simulation-ready output or supporting documentation.
 
 
 ### Schematic-only requests
